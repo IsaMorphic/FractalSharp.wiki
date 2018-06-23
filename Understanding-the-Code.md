@@ -1,5 +1,3 @@
-## Understanding the Code
-
 This document was created to preserve the meaning behind this code, as well as maintain its usefulness to others.  It contains a full map of all classes, structures, and namespaces used in this project.  To see more details about a specific class and its members, click the corresponding link.  
 
 --------------------------------------------
