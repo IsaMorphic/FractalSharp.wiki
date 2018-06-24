@@ -2,18 +2,18 @@ This document was created to preserve the meaning behind this code, as well as m
 
 --------------------------------------------
 
-+ Mandelbrot (namespace)
-    + Mandelbrot.Rendering (namespace)
-        + Mandelbrot.Imaging (namespace)
-            + DirectBitmap (class)
-            + RGB (struct)
-        + MandelbrotRenderer (class)
-        + RenderSettings (class)
-    + Mandelbrot.Utilities (namespace)
-        + IGenericMath\<T\> (interface)
-        + DoubleMath (class) | Inherits IGenericMath\<Double\>
-        + QuadrupleMath (class) | Inherits IGenericMath\<Quadruple\>
-    + Mandelbrot.Movies (namespace)
-        + MandelbrotMovieRenderer | Inherits MandelbrotRenderer
-        + ZoomMovieSettings | Inherits RenderSettings
++ [Mandelbrot](Mandelbrot) (namespace)
+    + [Mandelbrot.Rendering](Mandelbrot.Rendering) (namespace)
+        + [Mandelbrot.Imaging](Mandelbrot.Imaging) (namespace)
+            + [DirectBitmap](DirectBitmap) (class)
+            + [RGB](RGB) (struct)
+        + [MandelbrotRenderer](MandelbrotRenderer) (class)
+        + [RenderSettings](RenderSettings) (class)
+    + [Mandelbrot.Utilities](Mandelbrot.Utilities) (namespace)
+        + [IGenericMath\<T\>](IGenericMath) (interface)
+        + [DoubleMath](DoubleMath) (class) | Inherits [IGenericMath\<Double\>](IGenericMath)
+        + [QuadrupleMath](QuadrupleMath) (class) | Inherits [IGenericMath\<Quadruple\>](IGenericMath)
+    + [Mandelbrot.Movies](Mandelbrot.Movies) (namespace)
+        + [MandelbrotMovieRenderer](MandelbrotMovieRenderer) | Inherits [MandelbrotRenderer](MandelbrotRenderer)
+        + [ZoomMovieSettings](ZoomMovieSettings) | Inherits [RenderSettings](RenderSettings)
 
