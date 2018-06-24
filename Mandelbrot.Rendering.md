@@ -4,3 +4,5 @@ Immediate Children:
 + [Mandelbrot.Rendering.Imaging](Mandelbrot.Rendering.Imaging) (namespace)  
 + [MandelbrotRenderer](MandelbrotRenderer) (class)  
 + [RenderSettings](RenderSettings) (class)  
+
+Parent Namespace: [Mandelbrot](Mandelbrot)
