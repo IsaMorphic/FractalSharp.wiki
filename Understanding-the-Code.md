@@ -4,7 +4,7 @@ This document was created to preserve the meaning behind this code, as well as m
 
 + [Mandelbrot](Mandelbrot) (namespace)
     + [Mandelbrot.Rendering](Mandelbrot.Rendering) (namespace)
-        + [Mandelbrot.Imaging](Mandelbrot.Imaging) (namespace)
+        + [Mandelbrot.Rendering.Imaging](Mandelbrot.Rendering.Imaging) (namespace)
             + [DirectBitmap](DirectBitmap) (class)
             + [RGB](RGB) (struct)
         + [MandelbrotRenderer](MandelbrotRenderer) (class)
